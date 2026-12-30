@@ -1,0 +1,18 @@
+# KiCad backups, locks, and local user settings
+*-backups/
+*.kicad_prl
+*.bak
+*.bck
+*.lck
+~*.lck
+fp-info-cache
+*-cache.lib
+*-rescue.*
+*.net
+*.xml
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
